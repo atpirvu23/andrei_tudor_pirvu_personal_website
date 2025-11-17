@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pîrvu Andrei-Tudor - Contact</title>
+
+    <link rel="stylesheet" href="css/style.css" /> <!-- atașez stylesheet-ul comun -->
+  </head>
+
+  <body>
+    <!-- Navbar-ul site-ului, identic pe toate paginile -->
+    <header class="navbar">
+      <div class="logo">
+        <!-- logo-ul personal care trimite înapoi la pagina Home -->
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo personal" />
+        </a>
+      </div>
+
+      <!-- activatorul meniului pe mobil -->
+      <input type="checkbox" id="menu-toggle" />
+      <label class="hamburger" for="menu-toggle">&#9776;</label>
+
+      <!-- meniul de navigare -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portofolio.html">Portofoliu</a>
+        <a href="contact.html" class="active">Contact</a> <!-- pagina curentă -->
+      </nav>
+    </header>
+
+    <!-- Conținutul principal al paginii de contact -->
+    <main class="contact-page">
+
+      <!-- logo-ul mare afișat deasupra formularului -->
+      <div class="contact-photo">
+        <img src="images/logo.png" alt="Logo personal contact" />
+      </div>
+
+      <!-- Titlul principal al paginii -->
+      <h1 class="page-title">Contact</h1>
+
+      <!-- text introductiv pentru această secțiune -->
+      <p class="contact-intro">
+        Ai o întrebare, o propunere sau vrei să colaborăm? Îți răspund cu drag
+        cât de repede pot.
+      </p>
+
+      <!-- cardul alb în care se află formularul -->
+      <section class="contact-card">
+        <h2>Trimite-mi un mesaj</h2>
+
+        <!-- formular simplu care folosește mailto pentru trimitere -->
+        <form action="mailto:atpirvu@gmail.com" method="GET">
+          
+          <!-- câmpul pentru numele expeditorului -->
+          <label for="nume">Nume</label>
+          <input
+            type="text"
+            id="nume"
+            name="nume"
+            placeholder="Numele tău"
+            required
+          />
+
+          <!-- câmpul pentru titlul mesajului -->
+          <label for="subject">Subiect</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Titlul mesajului"
+            required
+          />
+
+          <!-- zona principală pentru mesaj -->
+          <label for="body">Mesaj</label>
+          <textarea
+            id="body"
+            name="body"
+            rows="5"
+            placeholder="Scrie mesajul aici..."
+            required
+          ></textarea>
+
+          <!-- butoanele de trimitere și resetare a formularului -->
+          <div class="actions">
+            <input type="submit" value="Trimite" />
+            <input type="reset" value="Șterge" />
+          </div>
+
+        </form>
+      </section>
+
+    <!-- Footer-ul paginii, afișat pe toată lățimea ecranului -->
+    <footer class="site-footer full-width-footer">
+      <div class="footer-links">
+        <a href="https://linkedin.com">LinkedIn</a>
+        <a href="https://instagram.com/atpirvu/">Instagram</a>
+        <a href="mailto:atpirvu@gmail.com">Email</a>
+      </div>
+
+      <p>&copy; 2025 Pîrvu Andrei-Tudor. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pîrvu Andrei-Tudor – Portofoliu</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- conectez pagina la fișierul CSS general -->
+  </head>
+
+  <body>
+    <!-- NAVBAR: bara de navigare a site-ului, identică pe toate paginile -->
+    <header class="navbar">
+      <div class="logo">
+        <!-- logo-ul meu, care mă trimite înapoi la Home -->
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <!-- checkbox-ul pentru meniul mobil -->
+      <input type="checkbox" id="menu-toggle" />
+      <!-- iconița hamburger care apare pe telefon/tabletă -->
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+      <!-- meniul de navigație -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portofolio.html" class="active">Portofoliu</a>
+        <!-- pagina curentă -->
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- CONȚINUT PRINCIPAL: containerul paginii de portofoliu -->
+    <main class="portfolio-container">
+      <!-- titlul mare al paginii -->
+      <h1 class="page-title">Portofoliu personal</h1>
+
+      <!-- descriere scurtă a secțiunii de portofoliu -->
+      <p class="portfolio-intro">
+        Aici vei găsi proiectele la care am lucrat până acum: aplicații,
+        website-uri, algoritmi, proiecte universitare și alte rezultate
+        relevante. Voi actualiza constant această secțiune pe măsură ce dezvolt
+        lucruri noi.
+      </p>
+
+      <!-- lista de carduri în care se află fiecare proiect -->
+      <section class="portfolio-list">
+        <!-- primul proiect: jocul "Beat the Bomb" -->
+        <div class="portfolio-card">
+          <h2>Beat the Bomb – joc interactiv în C</h2>
+          <p>
+            Joc interactiv, dezvoltat împreună cu 4 colegi în limbajul C, ca
+            parte a temei din cadrul materiei Structuri de Date și Algoritmi.
+            Este un joc bazat pe întrebări tehnice, dar și de cultură generală,
+            structurat pe mai multe niveluri de dificultate.
+          </p>
+          <p>
+            Pe măsură ce jucătorul răspunde corect, bomba devine mai puțin
+            instabilă, iar timpul rămas crește. Pe de altă parte, dacă răspunzi
+            greșit, pierzi vieți, iar „bomba explodează”.
+          </p>
+          <p>
+            Proiectul a fost realizat folosind structuri de date precum liste și
+            stive, precum și algoritmi de sortare și căutare.
+          </p>
+        </div>
+
+        <!-- al doilea proiect: jocul Spânzurătoarea în C++ -->
+        <div class="portfolio-card">
+          <h2>Spânzurătoarea – joc în C++</h2>
+          <p>
+            Joc realizat în C++ care implementează clasicul joc
+            „Spânzurătoarea”. Scopul jocului este ca utilizatorul să ghicească
+            un cuvânt ascuns, literă cu literă, având un număr limitat de
+            încercări. La fiecare greșeală, jocul afișează progresiv elementele
+            „spânzurătorii”.
+          </p>
+
+          <p>
+            Programul include verificări pentru litere deja introduse, afişarea
+            stadiului curent al cuvântului, numărul rămas de vieți și mesajele
+            corespunzătoare pentru câștig sau pierdere.
+          </p>
+
+          <p>
+            Proiectul a fost realizat folosind concepte de programare precum
+            manipularea șirurilor de caractere, funcții, structuri condiționale
+            și bucle, precum și o logică simplă de joc. Este un proiect care
+            dezvoltă gândirea algoritmică și gestionarea fluxului unui joc în
+            consolă.
+          </p>
+        </div>
+
+        <!-- al treilea proiect: baza de date a magazinului online -->
+        <div class="portfolio-card">
+          <h2>Bază de date pentru magazin online – mărimi mari</h2>
+
+          <p>
+            Proiect realizat ca aplicație practică pentru gestionarea bazei de
+            date a unui magazin online specializat în articole de îmbrăcăminte
+            pentru mărimi mari. Structura bazei de date administrează clienți,
+            produse, categorii, stocuri și comenzi.
+          </p>
+
+          <p>
+            Baza de date include tabele pentru utilizatori, produse, coș de
+            cumpărături, comenzi și recenzii, precum și relații de tip
+            one-to-many și many-to-many. Au fost implementate operații CRUD,
+            validări și interogări SQL complexe pentru filtrare și analiză.
+          </p>
+
+          <p>
+            Proiectul evidențiază cunoștințe solide de modelare a datelor,
+            normalizare, gestionare a relațiilor între tabele și optimizarea
+            unei baze de date utilizate într-un magazin online.
+          </p>
+        </div>
+
+        <!-- aici poți adăuga ușor alte proiecte copiind unul dintre carduri -->
+      </section>
+    </main>
+
+    <!-- FOOTER: zona de jos a paginii cu linkuri utile -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://linkedin.com">LinkedIn</a>
+        <a href="https://instagram.com/atpirvu/">Instagram</a>
+        <a href="mailto:atpirvu@gmail.com">Email</a>
+      </div>
+
+      <p>&copy; 2025 Pîrvu Andrei-Tudor. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

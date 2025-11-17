@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pîrvu Andrei-Tudor - Home</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- leg conexiunea dintre pagina și fișierul CSS -->
+  </head>
+
+  <body>
+    <!-- bara principală de navigare a site-ului (navbar-ul), prezentă pe toate paginile -->
+    <header class="navbar">
+      <!-- zona din stânga a navbarului unde afișez logo-ul personal -->
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo personal" />
+        </a>
+      </div>
+
+      <!-- checkbox-ul folosit ca "switch" pentru meniul mobil -->
+      <input type="checkbox" id="menu-toggle" />
+      <!-- iconița de tip hamburger care apare doar pe telefon/tabletă -->
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+      <!-- linkurile din meniul principal (Home, About, Portofoliu, Contact) -->
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="portofolio.html">Portofoliu</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- containerul care grupează poza mea cu secțiunea Educație, pe același rând -->
+    <div class="edu-container">
+      <!-- partea stângă: poza mea -->
+      <div class="left-profile">
+        <img src="images/me.jpg" alt="Pîrvu Andrei-Tudor" />
+      </div>
+
+      <!-- partea dreaptă: secțiunea Educație, într-un card alb -->
+      <div class="education-content section">
+        <h1>Educație</h1>
+
+        <!-- prima instituție: ciclul gimnazial -->
+        <h2>Școala Gimnazială Nr. 97 București</h2>
+        <p>
+          Perioada: Septembrie 2012 - Iunie 2020<br />
+          Am absolvit ciclul gimnazial cu rezultate foarte bune (media 10 și 9.8
+          la Evaluarea Națională). Am participat la diverse activități
+          extracurriculare.
+        </p>
+
+        <!-- liceul Șincai -->
+        <h2>Colegiul Național „Gheorghe Șincai” București</h2>
+        <p>
+          Perioada: Septembrie 2020 - Iulie 2024<br />
+          Am absolvit cu media generală 9.71 și media 9.53 la Bacalaureat.
+          Rezultate remarcabile la olimpiade și proiecte de programare.
+        </p>
+
+        <!-- facultatea actuală -->
+        <h2>Universitatea Politehnica București</h2>
+        <p>
+          Perioada: Septembrie 2024 - Prezent<br />
+          Student la Facultatea de Automatică și Calculatoare, specializarea
+          Ingineria Sistemelor. Pasionat de programare și dezvoltare software.
+        </p>
+      </div>
+    </div>
+
+    <!-- secțiunea Competențe, sub forma unui card mare pe toată lățimea -->
+    <section id="competences" class="section wide-section">
+      <h2>Competențe</h2>
+
+      <!-- listă simplă cu abilitățile mele -->
+      <ul class="skills-list">
+        <li>Programare – C++, C, HTML, CSS, Python</li>
+        <li>Digitale – ECDL nivel avansat (2023)</li>
+        <li>Abilități de comunicare și relaționare</li>
+        <li>Lucru în echipă</li>
+        <li>Gestionarea timpului și organizare, gândire critică</li>
+        <li>Adaptabilitate și rezolvare de probleme</li>
+      </ul>
+
+      <!-- subsecțiunea cu limbile străine -->
+      <h3>Limbi străine cunoscute</h3>
+
+      <!-- tabel cu cele trei limbi și nivelurile corespunzătoare -->
+      <table class="languages-table">
+        <thead>
+          <tr>
+            <th>Limba</th>
+            <th>Nivel</th>
+            <th>Certificare / Descriere</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Engleză</td>
+            <td>Avansat</td>
+            <td>C1</td>
+          </tr>
+          <tr>
+            <td>Franceză</td>
+            <td>Mediu</td>
+            <td>B1</td>
+          </tr>
+          <tr>
+            <td>Germană</td>
+            <td>Mediu</td>
+            <td>B1</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- secțiunea Hobby-uri, tot într-un card full-width -->
+    <section id="hobby" class="section wide-section">
+      <h2>Hobby-uri</h2>
+
+      <!-- lista cu hobby-urile mele prezentată simplu și direct -->
+      <ul class="hobby-list">
+        <li><strong>Fotbal</strong> – Activ ca arbitru, pasionat de sport.</li>
+        <li>
+          <strong>Informatica</strong> – Interes pentru programare și
+          tehnologie.
+        </li>
+        <li><strong>Jocuri video</strong> – Relaxare și competiție.</li>
+        <li>
+          <strong>Socializare</strong> – Îmi place să petrec timp cu prietenii.
+        </li>
+        <li><strong>Somn</strong> – Mă ajută să fiu productiv și creativ.</li>
+      </ul>
+    </section>
+
+    <!-- footerul paginii, cu linkuri utile și drepturi de autor -->
+    <footer>
+      <div class="footer-links">
+        <a href="https://linkedin.com">LinkedIn</a>
+        <a href="https://instagram.com/atpirvu/">Instagram</a>
+        <a href="mailto:atpirvu@gmail.com">Email</a>
+      </div>
+      <p>&copy; 2025 Pîrvu Andrei-Tudor. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

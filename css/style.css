@@ -1,0 +1,526 @@
+/* ===================== RESET ===================== */
+/* elimin marginile și padding-ul implicite ale browserului, pentru control total asupra layoutului */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===================== GENERAL ===================== */
+/* fontul de bază, culoarea fundalului și stilul general pentru text */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===================== NAVBAR ===================== */
+/* bara de navigare de sus: poziție fixă, culori, logo și linkuri */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background-color: #001f3f;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* logo-ul rotund din navbar */
+.logo a img {
+  height: 55px;
+  width: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.2s ease;
+}
+
+/* animație mică la hover pentru logo */
+.logo a img:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+/* linkurile din navbar în varianta desktop */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+/* stilul linkurilor din navbar */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.25s ease;
+}
+
+/* efect vizual când treci cu mouse-ul peste link */
+.nav-links a:hover {
+  color: #00b7ff;
+}
+
+/* stilul linkului care reprezintă pagina curentă */
+.nav-links .active {
+  border-bottom: 2px solid #00b7ff;
+}
+
+/* butonul de meniu pentru versiunea mobilă */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+/* ===================== SECTIONS BASE ===================== */
+/* stil general pentru secțiunile din site: fundal alb, padding, umbră */
+.section {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* stil unitar pentru titlurile secțiunilor */
+h1,
+h2,
+h3 {
+  color: #001f3f;
+}
+
+/* ===================== EDUCAȚIE (poză + text) ===================== */
+/* containerul care conține poza și textul din secțiunea Educație */
+.edu-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* menține alinierea verticală perfectă */
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* poza din partea stângă, ajustată pentru a se potrivi ca înălțime cu textul */
+.left-profile img {
+  height: 100%;
+  max-height: 900px;
+  width: auto;
+  max-width: 320px;
+  border-radius: 20px;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* partea dreaptă din secțiunea Educație */
+.education-content {
+  flex: 1;
+}
+
+/* ===================== SECȚIUNI COMPLETE (full width) ===================== */
+/* secțiunile Competențe și Hobby-uri, întinse pe toată lățimea */
+.wide-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* ===================== LISTE (Competențe + Hobby-uri) ===================== */
+/* listele cu bullet points din cele două secțiuni */
+.skills-list,
+.hobby-list {
+  margin-top: 15px;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+/* aspectul fiecărui element din listă */
+.skills-list li,
+.hobby-list li {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+/* ===================== TABEL LIMBI STRĂINE ===================== */
+/* tabelul pentru limbile străine */
+.languages-table {
+  width: 80%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+/* celulele tabelului */
+.languages-table th,
+.languages-table td {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  text-align: left;
+}
+
+/* antetul tabelului cu fundal albastru deschis */
+.languages-table th {
+  background-color: #e8f0ff;
+  color: #001f3f;
+  font-weight: bold;
+}
+
+/* ===================== FOOTER ===================== */
+/* zona de jos a paginii: fundal albastru închis, text alb */
+footer {
+  background-color: #001f3f;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+}
+
+/* linkurile din footer */
+.footer-links a {
+  color: #00b7ff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== RESPONSIVE ===================== */
+/* ajustări pentru ecrane mai mici (tablete+telefoane) */
+@media (max-width: 900px) {
+  .edu-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-profile img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+  }
+
+  .education-content {
+    width: 100%;
+  }
+}
+
+/* meniul tip hamburger pentru telefon */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 75px;
+    right: 0;
+    width: 100%;
+    background: #001f3f;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 0;
+    transform: translateY(-350px);
+    opacity: 0;
+    transition: 0.3s ease;
+    z-index: 999;
+  }
+
+  #menu-toggle:checked + .hamburger + .nav-links {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===================== ABOUT PAGE ===================== */
+/* containerul general al paginii About */
+.about-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* cardul alb din About */
+.about-card {
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* paragrafele din About */
+.about-card p {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* lista de obiective */
+.goals li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* poza poziționată central în About */
+.about-photo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.about-photo img {
+  width: 320px;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* ajustare pe mobil pentru poza About */
+@media (max-width: 768px) {
+  .about-photo img {
+    width: 220px;
+    border-radius: 14px;
+  }
+}
+
+/* ===================== CONTACT PAGE ===================== */
+/* containerul principal din pagina Contact */
+.contact-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* titlul mare „Contact” */
+.page-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #002244;
+  margin-bottom: 10px;
+}
+
+/* textul introductiv */
+.contact-intro {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #233142;
+}
+
+/* cardul formularului */
+.contact-card {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+}
+
+/* titlul din interiorul formularului */
+.contact-card h2 {
+  margin-bottom: 15px;
+  color: #002244;
+}
+
+/* etichetele de la inputuri */
+.contact-card label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+/* inputurile și textarea */
+.contact-card input[type="text"],
+.contact-card textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border: 1px solid #bfc7d1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #f7f9fc;
+}
+
+/* focus frumos la input */
+.contact-card input:focus,
+.contact-card textarea:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15);
+  background: #fff;
+}
+
+/* butoanele din formular */
+.actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions input[type="submit"] {
+  background: #002244;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.actions input[type="submit"]:hover {
+  background: #003366;
+}
+
+.actions input[type="reset"] {
+  background: #eef2f8;
+  border: none;
+  color: #002244;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* linkurile din secțiunea Contact */
+.direct-links h2 {
+  color: #002244;
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  margin-right: 20px;
+  color: #003366;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* poza/ logo din Contact */
+.contact-photo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 20px 0;
+}
+
+.contact-photo img {
+  width: 180px;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ajustare poză pe mobil */
+@media (max-width: 768px) {
+  .contact-photo img {
+    width: 140px;
+  }
+}
+
+/* ===================== FOOTER FULL WIDTH ===================== */
+/* varianta de footer extins pe toată lățimea */
+.full-width-footer {
+  background-color: #001f3f;
+  color: white;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  padding: 35px 0;
+  text-align: center;
+}
+
+.full-width-footer .footer-links a {
+  color: #cce0ff;
+  margin: 0 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.full-width-footer .footer-links a:hover {
+  text-decoration: underline;
+}
+
+.full-width-footer p {
+  margin-top: 12px;
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+/* sistemul care permite ca footerul să stea jos chiar și la puțin conținut */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ===================== PORTFOLIO PAGE ===================== */
+/* containerul general al portofoliului */
+.portfolio-container {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* textul introductiv */
+.portfolio-intro {
+  margin-bottom: 30px;
+  font-size: 18px;
+  color: #233142;
+}
+
+/* containerul în care se așază cardurile proiectelor */
+.portfolio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* cardurile proiectelor – identice ca stil cu cele din Home */
+.portfolio-card {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* titlul proiectului */
+.portfolio-card h2 {
+  margin-bottom: 10px;
+  color: #002244;
+}
+
+/* descrierea proiectului */
+.portfolio-card p {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* ajustări pentru telefon */
+@media (max-width: 768px) {
+  .portfolio-card {
+    padding: 20px;
+  }
+}
